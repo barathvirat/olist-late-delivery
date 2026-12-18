@@ -26,3 +26,14 @@ Roll out only if the review score rises and order completion does not drop beyon
 - A longer estimate may put some customers off buying
 - Reviews arrive weeks after delivery, so the test needs a long run
 - Only reviewed orders count, so results may not represent customers who don't leave reviews
+
+## Sample size
+Baseline review score 4.16 (standard deviation 1.28). Significance level 5%, power 80%, two-sided test.
+
+| Smallest improvement to detect | Reviewed orders per group | Total |
+|---|---|---|
+| +0.03 stars | 28,793 | 57,586 |
+| +0.05 stars | 10,366 | 20,732 |
+| +0.10 stars | 2,592 | 5,184 |
+
+Planned target: +0.05 stars, about 20,700 reviewed orders in total.
